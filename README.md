@@ -11,6 +11,14 @@ bluprint is an AI-powered web app and browser extension that turns room photos i
 - **3D Visualization**: Preview furniture at real scale in your virtual room
 - **Interactive Viewer**: Explore and design your space with an intuitive 3D interface
 
+## Screenshots
+
+### Landing Page
+![Landing Page](./screenshots/landing-page.png)
+
+### Furniture Storage
+![Furniture Storage](./screenshots/furniture-storage.png)
+
 ## Setup
 
 1. Install dependencies:
